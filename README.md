@@ -10,6 +10,6 @@ I read open-source code, report issues privately to maintainers, and publish sma
 - First assigned CVEs: [CVE-2026-141401](https://github.com/fb55/css-what/security/advisories/GHSA-4x64-245j-54h4) and [CVE-2026-141400](https://github.com/fb55/css-what/security/advisories/GHSA-2xp8-p559-r942) in css-what, for selectors that can carry CSS rule boundaries through parsing and output, and for deeply nested selectors that overflow the parser call stack.
 - [Buy Me a Coffee](https://buymeacoffee.com/ucsurf)
 
-As of 20 November 2026, 69 reports have been accepted by maintainers and 44 have been published as advisories.
+As of 9 December 2026, 101 reports have been accepted by maintainers and 66 have been published as advisories.
 
 Contact: [info@uc.surf](mailto:info@uc.surf)
