@@ -14,6 +14,6 @@ I read open-source code, report issues privately to maintainers, and publish sma
   - [CVE-2026-141400](https://github.com/fb55/css-what/security/advisories/GHSA-2xp8-p559-r942) in css-what, deeply nested selectors that overflow the parser call stack (credited with other reporters).
 - [Buy Me a Coffee](https://buymeacoffee.com/ucsurf)
 
-As of 15 December 2026, 115 reports have been accepted by maintainers and 83 have been published as advisories.
+As of 16 December 2026, 116 reports have been accepted by maintainers and 84 have been published as advisories.
 
 Contact: [info@uc.surf](mailto:info@uc.surf)
