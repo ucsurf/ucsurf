@@ -12,8 +12,9 @@ I read open-source code, report issues privately to maintainers, and publish sma
   - [CVE-2026-119196](https://github.com/pyasn1/pyasn1/security/advisories/GHSA-2qm8-x737-gmw5) in pyasn1, quadratic CPU use when decoding constructed BIT STRING values (credited with other reporters).
   - [CVE-2026-141401](https://github.com/fb55/css-what/security/advisories/GHSA-4x64-245j-54h4) in css-what, selectors that can carry CSS rule boundaries through parsing and output.
   - [CVE-2026-141400](https://github.com/fb55/css-what/security/advisories/GHSA-2xp8-p559-r942) in css-what, deeply nested selectors that overflow the parser call stack (credited with other reporters).
+  - [CVE-2026-129515](https://nlnetlabs.nl/downloads/unbound/CVE-2026-129515.txt) in unbound, a null pointer dereference while scrubbing empty CNAME RRsets (duplicate report; the vendor advisory credits other reporters).
 - [Buy Me a Coffee](https://buymeacoffee.com/ucsurf)
 
-As of 16 December 2026, 116 reports have been accepted by maintainers and 84 have been published as advisories.
+As of 16 December 2026, 119 reports have been accepted by maintainers and 87 have been published as advisories.
 
 Contact: [info@uc.surf](mailto:info@uc.surf)
