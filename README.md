@@ -16,6 +16,6 @@ I read open-source code, report issues privately to maintainers, and publish sma
   - [CVE-2026-154331](https://github.com/Kludex/python-multipart/security/advisories/GHSA-2mhv-3mch-9wvq) in python-multipart, Content-Disposition and Content-Type parameter parsing that differs from RFC 9110 (credited with other reporters).
 - [Buy Me a Coffee](https://buymeacoffee.com/ucsurf)
 
-As of 20 December 2026, 144 reports have been accepted by maintainers and 108 have been published as advisories.
+As of 20 December 2026, 144 reports have been accepted by maintainers and 109 have been published as advisories.
 
 Contact: [info@uc.surf](mailto:info@uc.surf)
